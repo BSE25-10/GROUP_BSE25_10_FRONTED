@@ -39,3 +39,5 @@ jobs:
       - name: Verify Docker image
         run: |
           docker pull kirabo793/docease-frontend:latest
+
+          ##PDATE TKEN IN GITHUB
