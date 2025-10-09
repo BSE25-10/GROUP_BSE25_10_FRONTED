@@ -33,11 +33,11 @@ jobs:
           file: ./Dockerfile
           platforms: linux/amd64
           push: true
-          tags: kirabo793/docease-frontend:latest  # Tag your Docker image appropriately
+          tags: ddamuliraowen/docease-frontend:latest  # Tag your Docker image appropriately
 
       # Step 5: Verify the image has been pushed (optional)
       - name: Verify Docker image
         run: |
-          docker pull kirabo793/docease-frontend:latest
+          docker pull ddamuliraowen/docease-frontend:latest
 
-          ##PDATE TKEN IN GITHUB
+          
